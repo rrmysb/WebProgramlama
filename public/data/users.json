@@ -1,0 +1,47 @@
+{
+  "users": [
+    {
+      "id": "u-rumeysa",
+      "role": "student",
+      "username": "rumeysa_b",
+      "fullName": "Rumeysa Baltacı",
+      "email": "rumeysa@studywith.local",
+      "password": "123",
+      "exam": "KPSS Lisans",
+      "branch": "",
+      "classroomIds": ["cls-kpss-mat"]
+    },
+    {
+      "id": "u-ayse",
+      "role": "student",
+      "username": "ayse_b",
+      "fullName": "Ayşe Baltacı",
+      "email": "ayse@studywith.local",
+      "password": "123456",
+      "exam": "KPSS Lisans",
+      "branch": "",
+      "classroomIds": ["cls-kpss-mat"]
+    },
+    {
+      "id": "u-mehmet",
+      "role": "teacher",
+      "username": "mehmet_y",
+      "fullName": "Mehmet Yılmaz",
+      "email": "mehmet@studywith.local",
+      "password": "123456",
+      "exam": "",
+      "branch": "KPSS Matematik",
+      "classroomIds": ["cls-kpss-mat"]
+    }
+  ],
+  "classrooms": [
+    {
+      "id": "cls-kpss-mat",
+      "name": "KPSS Matematik",
+      "classCode": "KPSS-MAT-01",
+      "teacherUsername": "mehmet_y",
+      "teacherName": "Mehmet Yılmaz",
+      "studentUsernames": ["rumeysa_b", "ayse_b"]
+    }
+  ]
+}

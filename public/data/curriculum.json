@@ -1,0 +1,99 @@
+{
+  "exams": {
+    "KPSS Lisans": {
+      "Matematik": [
+        {
+          "id": "top-temel",
+          "title": "Temel Kavramlar ve Sayılar",
+          "subtopics": [
+            { "id": "sub-temel-1", "title": "Temel Kavramlar ve Sayı Kümeleri" },
+            { "id": "sub-temel-2", "title": "Tek ve Çift Sayılar · Pozitif ve Negatif Sayılar" },
+            { "id": "sub-temel-3", "title": "Ardışık Sayılar ve Basamak Kavramı" }
+          ]
+        },
+        {
+          "id": "top-bolme",
+          "title": "Bölme, Bölünebilme, EBOB-EKOK ve Rasyonel Sayılar",
+          "subtopics": [
+            { "id": "sub-bolme-1", "title": "Bölme ve Bölünebilme Kuralları" },
+            { "id": "sub-bolme-2", "title": "Asal Çarpanlar, EBOB ve EKOK" },
+            { "id": "sub-bolme-3", "title": "Rasyonel ve Ondalıklı Sayılar" }
+          ]
+        },
+        {
+          "id": "top-cebirsel",
+          "title": "Denklemler, Eşitsizlikler ve Mutlak Değer",
+          "subtopics": [
+            { "id": "sub-cebir-1", "title": "1. Dereceden Denklemler ve Eşitsizlikler" },
+            { "id": "sub-cebir-2", "title": "Mutlak Değer" },
+            { "id": "sub-cebir-3", "title": "Üslü ve Köklü Sayılar" }
+          ]
+        },
+        {
+          "id": "top-oran",
+          "title": "Oran-Orantı ve Problemler",
+          "subtopics": [
+            { "id": "sub-oran-1", "title": "Oran-Orantı" },
+            { "id": "sub-oran-2", "title": "Sayı ve Kesir Problemleri" },
+            { "id": "sub-oran-3", "title": "Yüzde, Kâr-Zarar ve Karışım Problemleri" }
+          ]
+        }
+      ],
+      "Türkçe": [
+        {
+          "id": "top-paragraf",
+          "title": "Paragraf",
+          "subtopics": [
+            { "id": "sub-par-1", "title": "Ana Düşünce ve Yardımcı Düşünce" },
+            { "id": "sub-par-2", "title": "Paragrafta Yapı ve Akış" }
+          ]
+        }
+      ],
+      "Tarih": [
+        {
+          "id": "top-islamiyet-once",
+          "title": "İslamiyet Öncesi Türk Tarihi",
+          "subtopics": [
+            { "id": "sub-tar-1", "title": "Türk Devletleri ve Kültür-Uygarlık" }
+          ]
+        }
+      ],
+      "Coğrafya": [
+        {
+          "id": "top-turkiye-fiziki",
+          "title": "Türkiye'nin Fiziki Özellikleri",
+          "subtopics": [
+            { "id": "sub-cog-1", "title": "Yer Şekilleri ve İklim" }
+          ]
+        }
+      ],
+      "Vatandaşlık": [
+        {
+          "id": "top-temel-hukuk",
+          "title": "Hukukun Temel Kavramları ve Anayasa",
+          "subtopics": [
+            { "id": "sub-vat-1", "title": "Temel Hukuk ve Devlet Biçimleri" }
+          ]
+        }
+      ]
+    }
+  },
+  "studentProgress": {
+    "rumeysa_b": {
+      "completedSubtopics": ["sub-temel-1"],
+      "subtopicNotes": {
+        "sub-temel-1": [
+          {
+            "id": "cn-1",
+            "text": "Doğal sayılar 0'dan başlar; ardışık sayılarda terim sayısı kuralını kontrol et.",
+            "createdAt": "2026-12-12"
+          }
+        ]
+      }
+    },
+    "ayse_b": {
+      "completedSubtopics": [],
+      "subtopicNotes": {}
+    }
+  }
+}
