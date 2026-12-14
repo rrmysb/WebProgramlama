@@ -1,16 +1,27 @@
-# React + Vite
+# StudyWith — Akıllı Çalışma ve Görev Takip Platformu
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+StudyWith; öğrenci ve öğretmenlerin sınav hazırlık süreçlerini, günlük görevlerini, sınıf davet kodlarını, bireysel/toplu ödevlerini ve deneme netlerini tek bir çatı altında planlayıp takip edebilmeleri için geliştirilmiş modüler bir web uygulamasıdır.
 
-Currently, two official plugins are available:
+## Test Hesapları
+Sistemi öğrenci ve öğretmen rolleriyle doğrudan test edebilmek için aşağıdaki örnek bilgileri kullanabilirsiniz:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+| Rol | Kullanıcı Adı | Şifre | Kapsam |
+| :--- | :--- | :--- | :--- |
+| **Öğrenci** | `rumeysa_b` | `123` | Günlük görev takibi, sınıf koduna katılım, ödev ve deneme analizi |
+| **Öğretmen** | `mehmet_y` | `123456` | Sınıf oluşturma, davet kodu paylaşımı, ödev atama ve gelişim takibi |
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the Oxlint configuration
+## Proje Kapsamı ve Mevcut Durum
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- **Yalın Taslak Yapı:** Proje şu an temel çalışma akışlarını doğrulamak amacıyla yalın ve taslak bir sürüm olarak kurgulanmıştır. Bu çalışma, arka planda geliştirilen taskflow altyapısının akış ve ekran ihtiyaçlarını karşılamak üzere hazırlanmış basit bir arayüz niteliğindedir.
+- **Küçük Ölçekli Veri ve Yerel Depolama:** Uygulama, hızlı prototipleme ve kolay test edilebilirlik amacıyla küçük veri setleri ve tarayıcı tabanlı `LocalStorage` altyapısı üzerinde çalışmaktadır.
+- **Geliştirilebilir Modüler Mimari:** Sistem içerisinde ilerleyen aşamalarda detaylandırılacak ve genişletilecek modüller (gelişmiş raporlama, gerçek zamanlı bildirimler, sunucu tabanlı veritabanı entegrasyonu vb.) yer almaktadır.
+
+## Canlı Bağlantılar
+
+- **Canlı Uygulama (Netlify):**https://webprogramlama-20bf.netlify.app/
+
+
+
+
